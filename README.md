@@ -8,7 +8,7 @@ Sou **Jhonatan Ruan Alves Carneiro**, técnico em Administração pela ETE Profe
 
 ### Arduino e monitoramento da água · 2025
 
-De julho a dezembro, fui bolsista no projeto de monitoramento da água de reúso da minha escola, apoiado pela **FACEPE** no edital **Espaços CRIA 25/2025**. Programei em **C** a leitura dos sensores conectados ao Arduino. Com o protótipo, registramos a turbidez, o total de sólidos dissolvidos e o pH estimado da água.
+De julho a dezembro, fui bolsista no projeto de monitoramento da água de reúso da minha escola, apoiado pela **FACEPE** no edital **Espaços CRIA 25/2025**. Programei em **C** a leitura dos sensores conectados ao Arduino. Com o protótipo, monitoramos a **condutividade elétrica**, a turbidez, os sólidos totais dissolvidos (TDS) e o pH estimado da água.
 
 Programar os sensores em C foi um passo importante na minha formação. Aprendi a ligar o que eu escrevia no código às leituras que apareciam na tela. Essa experiência despertou meu interesse por **Python**, que hoje estudo para aprender a analisar dados como os que coletamos na escola.
 
@@ -24,7 +24,11 @@ Conquistamos o **2º lugar na etapa de Pernambuco do Desafio Liga Jovem 2026**, 
 
 ## Desenvolvimento web com IA
 
-Usei *vibe coding* na plataforma da **FluxVita**, no **Memória Versada** e nos **sites dos meus clientes**. Eu defino o que cada página precisa fazer, descrevo as funcionalidades para a IA, reviso o código gerado e oriento os ajustes.
+Usei *vibe coding* na plataforma da **FluxVita**, no **Memória Versada** e nos **sites dos meus clientes**.
+
+Antes de pedir qualquer código, imagino o site do ponto de vista de quem vai usá-lo. Defino a estrutura das páginas, o visual, as funcionalidades e o que deve acontecer a cada interação.
+
+Transformo essas decisões em instruções detalhadas para a IA, que gera o código com base no que especifiquei. Depois, comparo o resultado com o que imaginei, reviso o código e indico os ajustes necessários.
 
 ### [Memória Versada](https://memoriaversada.com.br) · Acervo digital
 
