@@ -1,32 +1,38 @@
-# Jhonatan Ruan Alves Carneiro
+![Jhonatan Ruan — Desenvolvimento web e programação em C. Ilustração em pixel art de um sensor ligado a um computador.](./fluxvita-pixel-art.png)
 
-Sou técnico em Administração pela ETE Professora Célia Siqueira, em São José do Egito (PE). Ainda na escola, trabalhei com sensores e desenvolvimento web. Hoje, também crio sites para clientes.
+Sou **Jhonatan Ruan Alves Carneiro**, técnico em Administração pela ETE Professora Célia Siqueira, em São José do Egito (PE). Hoje estudo **Python** e quero cursar **Ciência de Dados e Inteligência Artificial**.
 
-Quero estudar **Ciência de Dados e Inteligência Artificial** para entender melhor o que as medições revelam sobre as mudanças na qualidade da água.
+[LinkedIn](https://www.linkedin.com/in/jhonatan-ruan-114455421/) · [FluxVita](https://d774m9d964-gif.github.io/fluxvita/) · [Memória Versada](https://memoriaversada.com.br) · [Sites para clientes](#sites-para-clientes)
 
-[LinkedIn](https://www.linkedin.com/in/jhonatan-ruan-114455421/) · [Projetos](#projetos) · [Sites entregues](#sites-entregues-a-clientes)
+## Dos sensores em C à FluxVita
 
-## Projetos
+### Arduino e monitoramento da água · 2025
 
-### [FluxVita](https://d774m9d964-gif.github.io/fluxvita/) · Monitoramento da água
+De julho a dezembro, fui bolsista no projeto de monitoramento da água de reúso da minha escola, apoiado pela **FACEPE** no edital **Espaços CRIA 25/2025**. Programei em **C** a leitura dos sensores conectados ao Arduino. Com o protótipo, registramos a turbidez, o total de sólidos dissolvidos e o pH estimado da água.
 
-Desenvolvi a plataforma web da FluxVita para registrar medições da água e comparar os resultados de diferentes coletas. Na [equipe](https://d774m9d964-gif.github.io/fluxvita/#equipe), sou responsável por tecnologia e programação.
+Programar os sensores em C foi um passo importante na minha formação. Aprendi a ligar o que eu escrevia no código às leituras que apareciam na tela. Essa experiência despertou meu interesse por **Python**, que hoje estudo para aprender a analisar dados como os que coletamos na escola.
 
-Com a FluxVita, conquistamos o **2º lugar na etapa de Pernambuco do Desafio Liga Jovem 2026**, do Sebrae.
+### [FluxVita](https://d774m9d964-gif.github.io/fluxvita/) · 2026
+
+O protótipo da escola deu origem à FluxVita. Na [equipe](https://d774m9d964-gif.github.io/fluxvita/#equipe), sou responsável por tecnologia e programação. Desenvolvi a plataforma web em que o usuário registra as medições e compara os resultados de diferentes coletas.
+
+Conquistamos o **2º lugar na etapa de Pernambuco do Desafio Liga Jovem 2026**, do Sebrae.
+
+| Premiação da FluxVita · Sebrae | Declaração de orientação · FACEPE |
+| :---: | :---: |
+| [<img src="./fluxvita-sebrae.jpg" alt="FluxVita, segundo lugar na etapa estadual de Pernambuco do Desafio Liga Jovem" width="446">](./fluxvita-sebrae.jpg) | [<img src="./facepe-orientacao.png" alt="Declaração de orientação da FACEPE referente ao projeto com Arduino, com dados pessoais ocultos" width="173">](./facepe-orientacao.png) |
+
+## Desenvolvimento web com IA
+
+Usei *vibe coding* na plataforma da **FluxVita**, no **Memória Versada** e nos **sites dos meus clientes**. Eu defino o que cada página precisa fazer, descrevo as funcionalidades para a IA, reviso o código gerado e oriento os ajustes.
 
 ### [Memória Versada](https://memoriaversada.com.br) · Acervo digital
 
-Como voluntário, trabalhei com outro desenvolvedor na programação do acervo de São José do Egito. Ajudei a organizar as mídias e a ajustar a navegação do site. O projeto foi concluído com apoio do edital **MediaTech da FACEPE**.
+Como voluntário, desenvolvi com outro programador o acervo digital de São José do Egito. Trabalhei na organização das mídias e na navegação do site com o auxílio do Codex. O projeto foi concluído com apoio do edital **MediaTech da FACEPE**.
 
-### Arduino e sensores em C · Espaços CRIA
-
-Em 2025, como bolsista em um projeto apoiado pela **FACEPE**, programei em **C** a leitura dos sensores conectados ao Arduino. Monitoramos a água de reúso da escola e registramos a turbidez, os sólidos dissolvidos e o pH estimado. Esse protótipo deu origem à FluxVita.
-
-## Sites entregues a clientes
+### Sites para clientes
 
 Estes são dois dos sites que desenvolvi e vendi.
 
 - [**Dra. Valéria Oliveira**](https://dravaleriaoliveira.com.br/) · Site de odontologia com serviços, localização e contato por WhatsApp.
 - [**Francy Aires**](https://www.francyaires.com.br/) · Site desenvolvido sob encomenda.
-
-Uso ferramentas de IA como apoio na programação e reviso o código gerado. No Memória Versada, por exemplo, trabalhei com o Codex.
